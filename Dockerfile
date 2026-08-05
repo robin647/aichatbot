@@ -20,4 +20,7 @@ ENV DJANGO_SETTINGS_MODULE=config.settings
 # Collect static files during build (optional) - might be run as a release command instead
 RUN python manage.py collectstatic --noinput || true
 
-CMD ["gunicorn", "config.wsgi:application", "--bind", "0.0.0.0:8000", "--workers", "3"]
+COPY entrypoint.sh /app/entrypoint.sh
+RUN chmod +x /app/entrypoint.sh
+
+CMD ["/app/entrypoint.sh"]
