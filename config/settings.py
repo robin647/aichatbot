@@ -24,16 +24,34 @@ SECRET_KEY = os.environ.get(
 DEBUG = os.environ.get("DJANGO_DEBUG", "True") == "True"
 
 ALLOWED_HOSTS = [host.strip() for host in os.environ.get("DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1").split(",") if host.strip()]
+
+# Add Render domain support
+render_host = os.environ.get("RENDER_EXTERNAL_URL")
+if render_host:
+    # Extract hostname from full URL (e.g., https://aichatbot-ygul.onrender.com -> aichatbot-ygul.onrender.com)
+    render_hostname = render_host.replace("https://", "").replace("http://", "").strip("/")
+    if render_hostname and render_hostname not in ALLOWED_HOSTS:
+        ALLOWED_HOSTS.append(render_hostname)
+# Fallback: allow all .onrender.com domains in production (Render doesn't set RENDER_EXTERNAL_URL in render.yaml)
+if not render_host and not DEBUG:
+    ALLOWED_HOSTS.append("*.onrender.com")
+
+# Add Vercel domain support
 vercel_host = os.environ.get("VERCEL_URL")
-if vercel_host:
+if vercel_host and vercel_host not in ALLOWED_HOSTS:
     ALLOWED_HOSTS.append(vercel_host)
 
 CSRF_TRUSTED_ORIGINS = [
     "https://*.vercel.app",
     "https://*.vercel.app/",
+    "https://*.onrender.com",
 ]
+if render_host and render_host not in CSRF_TRUSTED_ORIGINS:
+    CSRF_TRUSTED_ORIGINS.append(render_host)
 if vercel_host:
-    CSRF_TRUSTED_ORIGINS.append(f"https://{vercel_host}")
+    vercel_origin = f"https://{vercel_host}"
+    if vercel_origin not in CSRF_TRUSTED_ORIGINS:
+        CSRF_TRUSTED_ORIGINS.append(vercel_origin)
 
 SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
 
