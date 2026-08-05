@@ -1,0 +1,133 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}AI Shopping Assistant — AIShop{% endblock %}
+
+{% block content %}
+<div class="chat-page-bg">
+    <div class="container chat-shell py-4">
+        <div class="row g-4">
+
+            <!-- Sidebar -->
+            <div class="col-lg-3 d-none d-lg-block">
+                <div class="side-card mb-3">
+                    <h6 class="side-card-title"><i class="bi bi-lightbulb-fill me-2"></i>Try asking</h6>
+                    <div class="d-flex flex-column gap-2" id="sidebarSuggestions">
+                        {% for q in suggested_questions %}
+                        <button class="suggestion-chip w-100 text-start" data-question="{{ q }}">{{ q }}</button>
+                        {% endfor %}
+                    </div>
+                </div>
+                <div class="side-card">
+                    <h6 class="side-card-title"><i class="bi bi-grid-fill me-2"></i>Browse Categories</h6>
+                    <div class="d-flex flex-column gap-1">
+                        {% for cat in categories %}
+                        <a href="{% url 'chat:catalog' %}?category={{ cat.slug }}" class="category-link">
+                            <i class="bi {{ cat.icon }} me-2"></i>{{ cat.name }}
+                        </a>
+                        {% endfor %}
+                    </div>
+                    <hr class="my-3 opacity-25">
+                    <p class="small text-muted mb-0"><i class="bi bi-box-seam me-1"></i>{{ product_count }} products available</p>
+                </div>
+            </div>
+
+            <!-- Chat window -->
+            <div class="col-lg-9">
+                <div class="chat-card">
+                    <!-- Header -->
+                    <div class="chat-header">
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="ai-avatar">
+                                <i class="bi bi-robot"></i>
+                                <span class="status-dot"></span>
+                            </div>
+                            <div>
+                                <div class="chat-header-title">Aria — Shopping Assistant</div>
+                                <div class="chat-header-sub"><span class="status-dot-inline"></span>Online · Ready to help</div>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button class="header-btn" id="newChatBtn" title="New chat"><i class="bi bi-plus-lg"></i></button>
+                            <button class="header-btn" id="clearChatBtn" title="Clear chat"><i class="bi bi-trash3"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Messages -->
+                    <div class="chat-body" id="chatBody">
+                        {% if not history %}
+                        <div class="welcome-block">
+                            <div class="welcome-avatar"><i class="bi bi-stars"></i></div>
+                            <h5 class="mt-3 mb-1">Hi, I'm Aria 👋</h5>
+                            <p class="text-muted mb-3">Ask me anything about our smartphones, laptops, headphones, smart watches, cameras, and accessories — I'll find exactly what you need.</p>
+                            <div class="d-flex flex-wrap justify-content-center gap-2 d-lg-none">
+                                {% for q in suggested_questions %}
+                                <button class="suggestion-chip" data-question="{{ q }}">{{ q }}</button>
+                                {% endfor %}
+                            </div>
+                        </div>
+                        {% else %}
+                            {% for m in history %}
+                                {% if m.role == "user" %}
+                                <div class="msg-row msg-user">
+                                    <div class="msg-bubble bubble-user">{{ m.content|linebreaksbr }}</div>
+                                    <div class="msg-avatar avatar-user"><i class="bi bi-person-fill"></i></div>
+                                </div>
+                                {% elif m.role == "assistant" %}
+                                <div class="msg-row msg-assistant">
+                                    <div class="msg-avatar avatar-ai"><i class="bi bi-robot"></i></div>
+                                    <div class="msg-col">
+                                        <div class="msg-bubble bubble-assistant">
+                                            {{ m.content|linebreaksbr }}
+                                            <button class="copy-btn" title="Copy"><i class="bi bi-clipboard"></i></button>
+                                        </div>
+                                        {% if m.products %}
+                                        <div class="product-card-row">
+                                            {% for p in m.products %}
+                                            {% include "chat/_product_card.html" with product=p %}
+                                            {% endfor %}
+                                        </div>
+                                        {% endif %}
+                                    </div>
+                                </div>
+                                {% endif %}
+                            {% endfor %}
+                        {% endif %}
+                    </div>
+
+                    <!-- Typing indicator (hidden by default) -->
+                    <div class="typing-row px-4" id="typingIndicator" style="display:none;">
+                        <div class="msg-avatar avatar-ai"><i class="bi bi-robot"></i></div>
+                        <div class="typing-bubble">
+                            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                        </div>
+                    </div>
+
+                    <!-- Input -->
+                    <div class="chat-input-area">
+                        <div class="input-pill">
+                            <textarea id="chatInput" rows="1" placeholder="Ask about products, prices, comparisons..." maxlength="2000"></textarea>
+                            <button id="sendBtn" class="send-btn" title="Send">
+                                <i class="bi bi-send-fill"></i>
+                            </button>
+                        </div>
+                        <p class="input-hint">Press Enter to send · Shift+Enter for a new line</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
+
+{% block extra_js %}
+<script>
+    window.CHAT_CONFIG = {
+        sendUrl: "{% url 'chat:send_message' %}",
+        clearUrl: "{% url 'chat:clear_chat' %}",
+        csrfToken: "{{ csrf_token }}"
+    };
+</script>
+<script src="{% static 'js/chat.js' %}"></script>
+{% endblock %}

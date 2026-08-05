@@ -1,0 +1,1477 @@
+[
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "admin",
+    "model": "logentry"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "auth",
+    "model": "permission"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "auth",
+    "model": "group"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "auth",
+    "model": "user"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "contenttypes",
+    "model": "contenttype"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "sessions",
+    "model": "session"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "products",
+    "model": "brand"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "products",
+    "model": "category"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "products",
+    "model": "product"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "chat",
+    "model": "chatsession"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "chat",
+    "model": "chatmessage"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 1,
+  "fields": {
+    "name": "Smartphones",
+    "slug": "smartphones",
+    "icon": "bi-phone"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 2,
+  "fields": {
+    "name": "Laptops",
+    "slug": "laptops",
+    "icon": "bi-laptop"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 3,
+  "fields": {
+    "name": "Headphones",
+    "slug": "headphones",
+    "icon": "bi-headphones"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 4,
+  "fields": {
+    "name": "Smart Watches",
+    "slug": "smart-watches",
+    "icon": "bi-smartwatch"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 5,
+  "fields": {
+    "name": "Cameras",
+    "slug": "cameras",
+    "icon": "bi-camera"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 6,
+  "fields": {
+    "name": "Accessories",
+    "slug": "accessories",
+    "icon": "bi-usb-plug"
+  }
+},
+{
+  "model": "products.brand",
+  "pk": 1,
+  "fields": {
+    "name": "Apple",
+    "slug": "apple"
+  }
+},
+{
+  "model": "products.brand",
+  "pk": 2,
+  "fields": {
+    "name": "Samsung",
+    "slug": "samsung"
+  }
+},
+{
+  "model": "products.brand",
+  "pk": 3,
+  "fields": {
+    "name": "Sony",
+    "slug": "sony"
+  }
+},
+{
+  "model": "products.brand",
+  "pk": 4,
+  "fields": {
+    "name": "Dell",
+    "slug": "dell"
+  }
+},
+{
+  "model": "products.brand",
+  "pk": 5,
+  "fields": {
+    "name": "HP",
+    "slug": "hp"
+  }
+},
+{
+  "model": "products.brand",
+  "pk": 6,
+  "fields": {
+    "name": "Lenovo",
+    "slug": "lenovo"
+  }
+},
+{
+  "model": "products.brand",
+  "pk": 7,
+  "fields": {
+    "name": "Google",
+    "slug": "google"
+  }
+},
+{
+  "model": "products.brand",
+  "pk": 8,
+  "fields": {
+    "name": "Bose",
+    "slug": "bose"
+  }
+},
+{
+  "model": "products.brand",
+  "pk": 9,
+  "fields": {
+    "name": "Garmin",
+    "slug": "garmin"
+  }
+},
+{
+  "model": "products.brand",
+  "pk": 10,
+  "fields": {
+    "name": "Canon",
+    "slug": "canon"
+  }
+},
+{
+  "model": "products.brand",
+  "pk": 11,
+  "fields": {
+    "name": "Anker",
+    "slug": "anker"
+  }
+},
+{
+  "model": "products.brand",
+  "pk": 12,
+  "fields": {
+    "name": "Logitech",
+    "slug": "logitech"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 1,
+  "fields": {
+    "name": "iPhone 16 Pro",
+    "slug": "apple-iphone-16-pro",
+    "category": 1,
+    "brand": 1,
+    "price": "1199.00",
+    "discount_price": "1099.00",
+    "description": "The iPhone 16 Pro delivers a stunning titanium design, the powerful A18 Pro chip, and a pro-grade camera system with 5x telephoto zoom. Perfect for photography enthusiasts and power users who want the best iOS has to offer.",
+    "specifications": {
+      "Display": "6.3\" Super Retina XDR",
+      "Chip": "A18 Pro",
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Camera": "48MP Triple Camera",
+      "Battery": "Up to 27h video"
+    },
+    "stock_quantity": 18,
+    "rating": "4.8",
+    "review_count": 342,
+    "image_url": "https://picsum.photos/seed/iphone16pro/500/500",
+    "tags": "flagship, camera, ios, premium",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.682Z",
+    "updated_at": "2026-08-04T15:41:13.683Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 2,
+  "fields": {
+    "name": "iPhone 16",
+    "slug": "apple-iphone-16",
+    "category": 1,
+    "brand": 1,
+    "price": "899.00",
+    "discount_price": null,
+    "description": "The standard iPhone 16 brings flagship performance to a more accessible price point, with a durable aluminum frame and an excellent dual-camera system for everyday photography.",
+    "specifications": {
+      "Display": "6.1\" Super Retina XDR",
+      "Chip": "A18",
+      "RAM": "6GB",
+      "Storage": "128GB",
+      "Camera": "48MP Dual Camera",
+      "Battery": "Up to 22h video"
+    },
+    "stock_quantity": 32,
+    "rating": "4.6",
+    "review_count": 218,
+    "image_url": "https://picsum.photos/seed/iphone16/500/500",
+    "tags": "ios, everyday, camera",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.683Z",
+    "updated_at": "2026-08-04T15:41:13.683Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 3,
+  "fields": {
+    "name": "Galaxy S25 Ultra",
+    "slug": "samsung-galaxy-s25-ultra",
+    "category": 1,
+    "brand": 2,
+    "price": "1299.00",
+    "discount_price": "1149.00",
+    "description": "Samsung's most powerful smartphone with a 200MP camera, built-in S Pen, and a massive 6.9-inch AMOLED display. Built for productivity and stunning photography alike.",
+    "specifications": {
+      "Display": "6.9\" Dynamic AMOLED 2X",
+      "Chip": "Snapdragon 8 Gen 4",
+      "RAM": "12GB",
+      "Storage": "512GB",
+      "Camera": "200MP Quad Camera",
+      "S Pen": "Included"
+    },
+    "stock_quantity": 14,
+    "rating": "4.7",
+    "review_count": 401,
+    "image_url": "https://picsum.photos/seed/galaxys25ultra/500/500",
+    "tags": "android, s-pen, camera, flagship, amoled",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.684Z",
+    "updated_at": "2026-08-04T15:41:13.684Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 4,
+  "fields": {
+    "name": "Galaxy S25",
+    "slug": "samsung-galaxy-s25",
+    "category": 1,
+    "brand": 2,
+    "price": "799.00",
+    "discount_price": "719.00",
+    "description": "A compact flagship with flagship-level performance, a bright AMOLED screen, and Samsung's latest Galaxy AI features baked right in.",
+    "specifications": {
+      "Display": "6.2\" Dynamic AMOLED 2X",
+      "Chip": "Snapdragon 8 Gen 4",
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Camera": "50MP Triple Camera"
+    },
+    "stock_quantity": 26,
+    "rating": "4.5",
+    "review_count": 156,
+    "image_url": "https://picsum.photos/seed/galaxys25/500/500",
+    "tags": "android, compact, amoled, ai",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.685Z",
+    "updated_at": "2026-08-04T15:41:13.685Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 5,
+  "fields": {
+    "name": "Pixel 9 Pro",
+    "slug": "google-pixel-9-pro",
+    "category": 1,
+    "brand": 7,
+    "price": "999.00",
+    "discount_price": null,
+    "description": "Google's Pixel 9 Pro combines a clean Android experience with the best-in-class computational photography and on-device Gemini AI features.",
+    "specifications": {
+      "Display": "6.3\" LTPO OLED",
+      "Chip": "Tensor G4",
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Camera": "50MP Triple Camera"
+    },
+    "stock_quantity": 20,
+    "rating": "4.6",
+    "review_count": 189,
+    "image_url": "https://picsum.photos/seed/pixel9pro/500/500",
+    "tags": "android, ai, clean-software, camera",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.685Z",
+    "updated_at": "2026-08-04T15:41:13.685Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 6,
+  "fields": {
+    "name": "Galaxy A55",
+    "slug": "samsung-galaxy-a55",
+    "category": 1,
+    "brand": 2,
+    "price": "449.00",
+    "discount_price": "399.00",
+    "description": "A great value mid-range smartphone with a vibrant AMOLED display and all-day battery life, ideal for budget-conscious shoppers who still want a premium feel.",
+    "specifications": {
+      "Display": "6.6\" AMOLED",
+      "Chip": "Exynos 1480",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Camera": "50MP Triple Camera"
+    },
+    "stock_quantity": 40,
+    "rating": "4.3",
+    "review_count": 98,
+    "image_url": "https://picsum.photos/seed/galaxya55/500/500",
+    "tags": "budget, amoled, mid-range",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.686Z",
+    "updated_at": "2026-08-04T15:41:13.686Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 7,
+  "fields": {
+    "name": "MacBook Pro 14 M4",
+    "slug": "apple-macbook-pro-14-m4",
+    "category": 2,
+    "brand": 1,
+    "price": "1999.00",
+    "discount_price": "1849.00",
+    "description": "The MacBook Pro 14-inch with the M4 chip offers exceptional performance for creative professionals, developers, and power users, with a gorgeous Liquid Retina XDR display.",
+    "specifications": {
+      "CPU": "Apple M4 Pro",
+      "RAM": "18GB",
+      "Storage": "512GB SSD",
+      "Display": "14.2\" Liquid Retina XDR",
+      "Battery": "Up to 18h",
+      "Weight": "1.6kg"
+    },
+    "stock_quantity": 12,
+    "rating": "4.9",
+    "review_count": 276,
+    "image_url": "https://picsum.photos/seed/macbookpro14/500/500",
+    "tags": "professional, creative, macos, premium",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.686Z",
+    "updated_at": "2026-08-04T15:41:13.686Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 8,
+  "fields": {
+    "name": "MacBook Air 13 M3",
+    "slug": "apple-macbook-air-13-m3",
+    "category": 2,
+    "brand": 1,
+    "price": "1099.00",
+    "discount_price": "999.00",
+    "description": "Thin, light, and fanless, the MacBook Air M3 is perfect for students and everyday productivity with all-day battery life and a stunning Retina display.",
+    "specifications": {
+      "CPU": "Apple M3",
+      "RAM": "8GB",
+      "Storage": "256GB SSD",
+      "Display": "13.6\" Liquid Retina",
+      "Battery": "Up to 18h",
+      "Weight": "1.24kg"
+    },
+    "stock_quantity": 25,
+    "rating": "4.7",
+    "review_count": 312,
+    "image_url": "https://picsum.photos/seed/macbookair13/500/500",
+    "tags": "lightweight, student, macos, everyday",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.687Z",
+    "updated_at": "2026-08-04T15:41:13.687Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 9,
+  "fields": {
+    "name": "Dell XPS 15",
+    "slug": "dell-dell-xps-15",
+    "category": 2,
+    "brand": 4,
+    "price": "1799.00",
+    "discount_price": "1599.00",
+    "description": "A premium Windows ultrabook with a stunning InfinityEdge display, powerful Intel processor, and a sleek CNC-machined aluminum chassis for professionals on the go.",
+    "specifications": {
+      "CPU": "Intel Core Ultra 9",
+      "RAM": "32GB",
+      "Storage": "1TB SSD",
+      "GPU": "RTX 4060",
+      "Display": "15.6\" 3.5K OLED"
+    },
+    "stock_quantity": 9,
+    "rating": "4.6",
+    "review_count": 143,
+    "image_url": "https://picsum.photos/seed/dellxps15/500/500",
+    "tags": "windows, professional, oled, powerful",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.687Z",
+    "updated_at": "2026-08-04T15:41:13.687Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 10,
+  "fields": {
+    "name": "HP Omen 16",
+    "slug": "hp-hp-omen-16",
+    "category": 2,
+    "brand": 5,
+    "price": "1499.00",
+    "discount_price": "1349.00",
+    "description": "A dedicated gaming laptop with a high-refresh display and serious graphics horsepower, built to handle the latest AAA titles at high settings.",
+    "specifications": {
+      "CPU": "AMD Ryzen 9",
+      "RAM": "16GB",
+      "Storage": "1TB SSD",
+      "GPU": "RTX 4070",
+      "Display": "16\" QHD 240Hz",
+      "Cooling": "Tri-fan Cryo Chamber"
+    },
+    "stock_quantity": 15,
+    "rating": "4.5",
+    "review_count": 201,
+    "image_url": "https://picsum.photos/seed/hpomen16/500/500",
+    "tags": "gaming, high-refresh, rtx, powerful",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.687Z",
+    "updated_at": "2026-08-04T15:41:13.687Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 11,
+  "fields": {
+    "name": "Lenovo Legion Pro 7",
+    "slug": "lenovo-lenovo-legion-pro-7",
+    "category": 2,
+    "brand": 6,
+    "price": "2199.00",
+    "discount_price": "1999.00",
+    "description": "A top-tier gaming laptop built for enthusiasts, packing a flagship GPU and a blazing-fast display for competitive esports and demanding AAA games alike.",
+    "specifications": {
+      "CPU": "Intel Core i9",
+      "RAM": "32GB",
+      "Storage": "2TB SSD",
+      "GPU": "RTX 4080",
+      "Display": "16\" QHD+ 240Hz"
+    },
+    "stock_quantity": 6,
+    "rating": "4.8",
+    "review_count": 87,
+    "image_url": "https://picsum.photos/seed/legionpro7/500/500",
+    "tags": "gaming, flagship, rtx, esports",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.688Z",
+    "updated_at": "2026-08-04T15:41:13.688Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 12,
+  "fields": {
+    "name": "Lenovo ThinkPad X1 Carbon",
+    "slug": "lenovo-lenovo-thinkpad-x1-carbon",
+    "category": 2,
+    "brand": 6,
+    "price": "1649.00",
+    "discount_price": null,
+    "description": "The business standard: legendary ThinkPad durability, a comfortable keyboard, and enterprise security features in an ultra-portable magnesium chassis.",
+    "specifications": {
+      "CPU": "Intel Core Ultra 7",
+      "RAM": "16GB",
+      "Storage": "512GB SSD",
+      "Display": "14\" 2.8K OLED",
+      "Weight": "1.12kg"
+    },
+    "stock_quantity": 17,
+    "rating": "4.7",
+    "review_count": 165,
+    "image_url": "https://picsum.photos/seed/thinkpadx1/500/500",
+    "tags": "business, portable, durable, professional",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.688Z",
+    "updated_at": "2026-08-04T15:41:13.688Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 13,
+  "fields": {
+    "name": "HP Pavilion 15",
+    "slug": "hp-hp-pavilion-15",
+    "category": 2,
+    "brand": 5,
+    "price": "649.00",
+    "discount_price": "579.00",
+    "description": "A dependable everyday laptop for browsing, schoolwork, and office tasks, offering solid performance at a budget-friendly price.",
+    "specifications": {
+      "CPU": "Intel Core i5",
+      "RAM": "8GB",
+      "Storage": "512GB SSD",
+      "Display": "15.6\" FHD"
+    },
+    "stock_quantity": 35,
+    "rating": "4.2",
+    "review_count": 122,
+    "image_url": "https://picsum.photos/seed/hppavilion15/500/500",
+    "tags": "budget, everyday, student",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.689Z",
+    "updated_at": "2026-08-04T15:41:13.689Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 14,
+  "fields": {
+    "name": "Sony WH-1000XM6",
+    "slug": "sony-sony-wh-1000xm6",
+    "category": 3,
+    "brand": 3,
+    "price": "449.00",
+    "discount_price": "399.00",
+    "description": "Industry-leading noise cancellation meets exceptional sound quality in Sony's flagship over-ear headphones, with 30-hour battery life and crystal-clear call quality.",
+    "specifications": {
+      "Type": "Over-ear, Wireless",
+      "ANC": "Yes, Adaptive",
+      "Battery": "30 hours",
+      "Bluetooth": "5.3",
+      "Weight": "250g"
+    },
+    "stock_quantity": 22,
+    "rating": "4.9",
+    "review_count": 512,
+    "image_url": "https://picsum.photos/seed/sonywh1000xm6/500/500",
+    "tags": "noise-cancelling, wireless, premium, travel",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.689Z",
+    "updated_at": "2026-08-04T15:41:13.689Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 15,
+  "fields": {
+    "name": "Bose QuietComfort Ultra",
+    "slug": "bose-bose-quietcomfort-ultra",
+    "category": 3,
+    "brand": 8,
+    "price": "429.00",
+    "discount_price": "379.00",
+    "description": "Bose's most immersive noise cancellation yet, paired with spatial audio for a rich, three-dimensional soundstage. A favorite among frequent flyers.",
+    "specifications": {
+      "Type": "Over-ear, Wireless",
+      "ANC": "Yes, Immersive",
+      "Battery": "24 hours",
+      "Bluetooth": "5.3"
+    },
+    "stock_quantity": 19,
+    "rating": "4.8",
+    "review_count": 289,
+    "image_url": "https://picsum.photos/seed/boseqcultra/500/500",
+    "tags": "noise-cancelling, spatial-audio, travel, premium",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.690Z",
+    "updated_at": "2026-08-04T15:41:13.690Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 16,
+  "fields": {
+    "name": "AirPods Pro 3",
+    "slug": "apple-airpods-pro-3",
+    "category": 3,
+    "brand": 1,
+    "price": "249.00",
+    "discount_price": "219.00",
+    "description": "Apple's flagship earbuds with adaptive noise cancellation, transparency mode, and seamless integration across all your Apple devices.",
+    "specifications": {
+      "Type": "In-ear, True Wireless",
+      "ANC": "Yes, Adaptive",
+      "Battery": "6h (30h with case)",
+      "Chip": "H2"
+    },
+    "stock_quantity": 45,
+    "rating": "4.7",
+    "review_count": 634,
+    "image_url": "https://picsum.photos/seed/airpodspro3/500/500",
+    "tags": "earbuds, wireless, ios, compact",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.691Z",
+    "updated_at": "2026-08-04T15:41:13.691Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 17,
+  "fields": {
+    "name": "Sony WF-1000XM5",
+    "slug": "sony-sony-wf-1000xm5",
+    "category": 3,
+    "brand": 3,
+    "price": "299.00",
+    "discount_price": null,
+    "description": "Compact true wireless earbuds with best-in-class noise cancellation and Sony's LDAC high-resolution audio codec for audiophile-grade sound on the go.",
+    "specifications": {
+      "Type": "In-ear, True Wireless",
+      "ANC": "Yes",
+      "Battery": "8h (24h with case)",
+      "Codec": "LDAC"
+    },
+    "stock_quantity": 28,
+    "rating": "4.6",
+    "review_count": 245,
+    "image_url": "https://picsum.photos/seed/sonywf1000xm5/500/500",
+    "tags": "earbuds, wireless, hi-res-audio",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.691Z",
+    "updated_at": "2026-08-04T15:41:13.691Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 18,
+  "fields": {
+    "name": "Anker Soundcore Life Q30",
+    "slug": "anker-anker-soundcore-life-q30",
+    "category": 3,
+    "brand": 11,
+    "price": "79.99",
+    "discount_price": "59.99",
+    "description": "Budget-friendly ANC headphones that punch well above their price, delivering solid noise cancellation and warm, bassy sound for everyday listening.",
+    "specifications": {
+      "Type": "Over-ear, Wireless",
+      "ANC": "Yes",
+      "Battery": "40 hours",
+      "Bluetooth": "5.2"
+    },
+    "stock_quantity": 60,
+    "rating": "4.4",
+    "review_count": 891,
+    "image_url": "https://picsum.photos/seed/ankerlifeq30/500/500",
+    "tags": "budget, noise-cancelling, value, everyday",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.692Z",
+    "updated_at": "2026-08-04T15:41:13.692Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 19,
+  "fields": {
+    "name": "Apple Watch Series 10",
+    "slug": "apple-apple-watch-series-10",
+    "category": 4,
+    "brand": 1,
+    "price": "429.00",
+    "discount_price": "389.00",
+    "description": "Apple's thinnest watch yet, with a larger always-on display, advanced health sensors, and deep integration with the iPhone ecosystem.",
+    "specifications": {
+      "Display": "AMOLED Always-On",
+      "Battery": "18 hours",
+      "Water Resistance": "50m",
+      "Sensors": "ECG, Blood Oxygen, Temperature"
+    },
+    "stock_quantity": 24,
+    "rating": "4.7",
+    "review_count": 356,
+    "image_url": "https://picsum.photos/seed/applewatch10/500/500",
+    "tags": "amoled, health, fitness, ios",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.692Z",
+    "updated_at": "2026-08-04T15:41:13.692Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 20,
+  "fields": {
+    "name": "Galaxy Watch 7",
+    "slug": "samsung-galaxy-watch-7",
+    "category": 4,
+    "brand": 2,
+    "price": "349.00",
+    "discount_price": "299.00",
+    "description": "A sleek, powerful smartwatch for Android users with comprehensive health tracking, a brilliant AMOLED screen, and long battery life.",
+    "specifications": {
+      "Display": "1.5\" AMOLED",
+      "Battery": "40 hours",
+      "Water Resistance": "5ATM",
+      "Sensors": "BioActive Sensor, ECG"
+    },
+    "stock_quantity": 21,
+    "rating": "4.5",
+    "review_count": 198,
+    "image_url": "https://picsum.photos/seed/galaxywatch7/500/500",
+    "tags": "amoled, android, health, fitness",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.692Z",
+    "updated_at": "2026-08-04T15:41:13.692Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 21,
+  "fields": {
+    "name": "Garmin Fenix 8",
+    "slug": "garmin-garmin-fenix-8",
+    "category": 4,
+    "brand": 9,
+    "price": "899.00",
+    "discount_price": null,
+    "description": "A rugged, GPS-loaded multisport watch built for serious athletes and outdoor adventurers, with weeks of battery life and advanced training metrics.",
+    "specifications": {
+      "Display": "AMOLED",
+      "Battery": "Up to 3 weeks (smartwatch mode)",
+      "GPS": "Multi-band",
+      "Water Resistance": "10ATM"
+    },
+    "stock_quantity": 8,
+    "rating": "4.8",
+    "review_count": 134,
+    "image_url": "https://picsum.photos/seed/garminfenix8/500/500",
+    "tags": "outdoor, gps, fitness, rugged, amoled",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.693Z",
+    "updated_at": "2026-08-04T15:41:13.693Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 22,
+  "fields": {
+    "name": "Garmin Venu 4",
+    "slug": "garmin-garmin-venu-4",
+    "category": 4,
+    "brand": 9,
+    "price": "449.00",
+    "discount_price": "399.00",
+    "description": "A stylish fitness-focused smartwatch with a bright AMOLED display, on-wrist workouts, and excellent sleep and stress tracking.",
+    "specifications": {
+      "Display": "AMOLED",
+      "Battery": "Up to 10 days",
+      "Water Resistance": "5ATM"
+    },
+    "stock_quantity": 16,
+    "rating": "4.6",
+    "review_count": 112,
+    "image_url": "https://picsum.photos/seed/garminvenu4/500/500",
+    "tags": "fitness, amoled, sleep-tracking",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.694Z",
+    "updated_at": "2026-08-04T15:41:13.694Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 23,
+  "fields": {
+    "name": "Canon EOS R8",
+    "slug": "canon-canon-eos-r8",
+    "category": 5,
+    "brand": 10,
+    "price": "1499.00",
+    "discount_price": "1349.00",
+    "description": "A lightweight full-frame mirrorless camera that punches above its class, offering excellent autofocus and 4K video for content creators and enthusiasts.",
+    "specifications": {
+      "Sensor": "24.2MP Full-Frame CMOS",
+      "Video": "4K 60p",
+      "ISO": "100-102400",
+      "Weight": "461g"
+    },
+    "stock_quantity": 7,
+    "rating": "4.7",
+    "review_count": 76,
+    "image_url": "https://picsum.photos/seed/canoneosr8/500/500",
+    "tags": "mirrorless, full-frame, video, content-creation",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.694Z",
+    "updated_at": "2026-08-04T15:41:13.694Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 24,
+  "fields": {
+    "name": "Sony Alpha A7 IV",
+    "slug": "sony-sony-alpha-a7-iv",
+    "category": 5,
+    "brand": 3,
+    "price": "2499.00",
+    "discount_price": "2299.00",
+    "description": "A versatile hybrid full-frame mirrorless camera loved by professionals for its exceptional image quality, robust autofocus, and pro-grade video capabilities.",
+    "specifications": {
+      "Sensor": "33MP Full-Frame CMOS",
+      "Video": "4K 60p",
+      "ISO": "100-51200",
+      "Stabilization": "5-axis IBIS"
+    },
+    "stock_quantity": 5,
+    "rating": "4.9",
+    "review_count": 210,
+    "image_url": "https://picsum.photos/seed/sonya7iv/500/500",
+    "tags": "professional, full-frame, hybrid, video",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.695Z",
+    "updated_at": "2026-08-04T15:41:13.695Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 25,
+  "fields": {
+    "name": "Canon PowerShot G7X III",
+    "slug": "canon-canon-powershot-g7x-iii",
+    "category": 5,
+    "brand": 10,
+    "price": "749.00",
+    "discount_price": "649.00",
+    "description": "A pocketable compact camera favored by vloggers, with a bright lens and flip-up screen for easy selfie framing and livestreaming.",
+    "specifications": {
+      "Sensor": "20.1MP 1-inch CMOS",
+      "Video": "4K 30p",
+      "Zoom": "4.2x Optical"
+    },
+    "stock_quantity": 13,
+    "rating": "4.4",
+    "review_count": 158,
+    "image_url": "https://picsum.photos/seed/canong7x3/500/500",
+    "tags": "compact, vlogging, portable",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.695Z",
+    "updated_at": "2026-08-04T15:41:13.695Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 26,
+  "fields": {
+    "name": "Anker 737 Power Bank",
+    "slug": "anker-anker-737-power-bank",
+    "category": 6,
+    "brand": 11,
+    "price": "149.99",
+    "discount_price": "119.99",
+    "description": "A high-capacity 24,000mAh power bank with fast 140W charging, capable of powering a laptop and phone simultaneously on a single trip.",
+    "specifications": {
+      "Capacity": "24,000mAh",
+      "Output": "140W Max",
+      "Ports": "2x USB-C, 1x USB-A"
+    },
+    "stock_quantity": 38,
+    "rating": "4.6",
+    "review_count": 421,
+    "image_url": "https://picsum.photos/seed/anker737/500/500",
+    "tags": "power-bank, fast-charging, travel",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.696Z",
+    "updated_at": "2026-08-04T15:41:13.696Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 27,
+  "fields": {
+    "name": "Logitech MX Master 3S",
+    "slug": "logitech-logitech-mx-master-3s",
+    "category": 6,
+    "brand": 12,
+    "price": "99.99",
+    "discount_price": "84.99",
+    "description": "The gold standard wireless mouse for productivity, with an ultra-precise sensor, silent clicks, and seamless multi-device switching.",
+    "specifications": {
+      "Sensor": "8000 DPI",
+      "Battery": "Up to 70 days",
+      "Connectivity": "Bluetooth, USB Receiver"
+    },
+    "stock_quantity": 50,
+    "rating": "4.8",
+    "review_count": 674,
+    "image_url": "https://picsum.photos/seed/mxmaster3s/500/500",
+    "tags": "productivity, wireless, ergonomic, office",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.696Z",
+    "updated_at": "2026-08-04T15:41:13.696Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 28,
+  "fields": {
+    "name": "Anker 65W GaN Charger",
+    "slug": "anker-anker-65w-gan-charger",
+    "category": 6,
+    "brand": 11,
+    "price": "49.99",
+    "discount_price": "39.99",
+    "description": "A compact three-port GaN fast charger small enough to fit in your pocket, powerful enough to charge a laptop, phone, and tablet at once.",
+    "specifications": {
+      "Output": "65W Max",
+      "Ports": "2x USB-C, 1x USB-A",
+      "Technology": "GaN II"
+    },
+    "stock_quantity": 65,
+    "rating": "4.7",
+    "review_count": 389,
+    "image_url": "https://picsum.photos/seed/anker65wgan/500/500",
+    "tags": "charger, compact, fast-charging, travel",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.697Z",
+    "updated_at": "2026-08-04T15:41:13.697Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 29,
+  "fields": {
+    "name": "Logitech G Pro X Superlight 2",
+    "slug": "logitech-logitech-g-pro-x-superlight-2",
+    "category": 6,
+    "brand": 12,
+    "price": "159.99",
+    "discount_price": "139.99",
+    "description": "An ultra-lightweight wireless gaming mouse trusted by esports professionals, offering pinpoint accuracy and a featherweight 60g design.",
+    "specifications": {
+      "Weight": "60g",
+      "Sensor": "32K DPI HERO",
+      "Battery": "Up to 95 hours"
+    },
+    "stock_quantity": 19,
+    "rating": "4.8",
+    "review_count": 267,
+    "image_url": "https://picsum.photos/seed/gprox2/500/500",
+    "tags": "gaming, wireless, lightweight, esports",
+    "is_active": true,
+    "created_at": "2026-08-04T15:41:13.697Z",
+    "updated_at": "2026-08-04T15:41:13.697Z"
+  }
+},
+{
+  "model": "chat.chatsession",
+  "pk": "0d2c9643-c970-4b5d-9e08-3750fa41899c",
+  "fields": {
+    "session_key": "2zrjp4umtf72pzq785sv0g5jl29z4qya",
+    "created_at": "2026-08-05T13:32:59.192Z",
+    "updated_at": "2026-08-05T13:32:59.192Z"
+  }
+},
+{
+  "model": "chat.chatsession",
+  "pk": "3ad877ae-cbcd-4c09-ac14-40082674b128",
+  "fields": {
+    "session_key": "c7bawg558scm9elnosclfm68ni9ugn27",
+    "created_at": "2026-08-04T16:32:33.415Z",
+    "updated_at": "2026-08-04T16:32:33.415Z"
+  }
+},
+{
+  "model": "chat.chatsession",
+  "pk": "986d63f9-a18a-45a0-bfd7-07c762cccf78",
+  "fields": {
+    "session_key": "dtoponss6hq4i1pmg7kfeu686kwla5i4",
+    "created_at": "2026-08-05T13:48:09.484Z",
+    "updated_at": "2026-08-05T13:48:09.484Z"
+  }
+},
+{
+  "model": "chat.chatsession",
+  "pk": "cd8df1d1-af90-466a-8a21-61fbf71040e5",
+  "fields": {
+    "session_key": "uj0owob404yu0655y2lfyvur6fix3z1z",
+    "created_at": "2026-08-04T15:50:26.884Z",
+    "updated_at": "2026-08-04T15:50:26.884Z"
+  }
+},
+{
+  "model": "chat.chatsession",
+  "pk": "fb79b36a-800c-4816-a40b-01c444a34ca0",
+  "fields": {
+    "session_key": "xnez413xw7s5cpyoqkwx18kwdcp3w83z",
+    "created_at": "2026-08-05T13:46:16.651Z",
+    "updated_at": "2026-08-05T13:46:16.651Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 1,
+  "fields": {
+    "session": "cd8df1d1-af90-466a-8a21-61fbf71040e5",
+    "role": "user",
+    "content": "hi",
+    "referenced_products": [],
+    "latency_ms": null,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-04T15:51:25.355Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 2,
+  "fields": {
+    "session": "cd8df1d1-af90-466a-8a21-61fbf71040e5",
+    "role": "assistant",
+    "content": "Hello. Welcome to our online electronics store. I'm Aria, your shopping assistant today. How can I help you find what you're looking for?",
+    "referenced_products": [],
+    "latency_ms": 659,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-04T15:51:26.032Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 3,
+  "fields": {
+    "session": "cd8df1d1-af90-466a-8a21-61fbf71040e5",
+    "role": "user",
+    "content": "tmr kache ki ki product available ache",
+    "referenced_products": [],
+    "latency_ms": null,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-04T15:52:21.866Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 4,
+  "fields": {
+    "session": "cd8df1d1-af90-466a-8a21-61fbf71040e5",
+    "role": "assistant",
+    "content": "We have a variety of products available. Here are a few options:\n* Cameras: Sony Alpha A7 IV\n* Headphones: Sony WH-1000XM6, Bose QuietComfort Ultra\n* Laptops: MacBook Pro 14 M4, Lenovo Legion Pro 7\n* Accessories: Logitech G Pro X Superlight 2, Logitech MX Master 3S\n* Smart Watches: Garmin Fenix 8\n\nWhich category are you interested in?",
+    "referenced_products": [],
+    "latency_ms": 568,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-04T15:52:22.448Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 5,
+  "fields": {
+    "session": "cd8df1d1-af90-466a-8a21-61fbf71040e5",
+    "role": "user",
+    "content": "tell me the price of sony alpha a7 iv",
+    "referenced_products": [],
+    "latency_ms": null,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-04T15:54:54.540Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 6,
+  "fields": {
+    "session": "cd8df1d1-af90-466a-8a21-61fbf71040e5",
+    "role": "assistant",
+    "content": "The Sony Alpha A7 IV is currently available for $2299.0, which is a discounted price from its original price of $2499.0. Please note that we have limited stock, with only 5 units available.",
+    "referenced_products": [
+      "sony-sony-alpha-a7-iv"
+    ],
+    "latency_ms": 534,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-04T15:54:55.086Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 7,
+  "fields": {
+    "session": "cd8df1d1-af90-466a-8a21-61fbf71040e5",
+    "role": "user",
+    "content": "Gaming laptop with RTX graphics",
+    "referenced_products": [],
+    "latency_ms": null,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-04T15:57:16.240Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 8,
+  "fields": {
+    "session": "cd8df1d1-af90-466a-8a21-61fbf71040e5",
+    "role": "assistant",
+    "content": "We have a couple of great options for gaming laptops with RTX graphics. The Lenovo Legion Pro 7 features an RTX 4080 GPU, 32GB of RAM, and a 16\" QHD+ 240Hz display, all for $1999.0. Alternatively, the HP Omen 16 comes with an RTX 4070 GPU, 16GB of RAM, and a 16\" QHD 240Hz display, priced at $1349.0. Both are high-performance laptops, but the Lenovo has a more powerful GPU and more RAM.",
+    "referenced_products": [
+      "lenovo-lenovo-legion-pro-7",
+      "hp-hp-omen-16"
+    ],
+    "latency_ms": 710,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-04T15:57:16.963Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 9,
+  "fields": {
+    "session": "3ad877ae-cbcd-4c09-ac14-40082674b128",
+    "role": "user",
+    "content": "hi",
+    "referenced_products": [],
+    "latency_ms": null,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-04T16:32:58.584Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 10,
+  "fields": {
+    "session": "3ad877ae-cbcd-4c09-ac14-40082674b128",
+    "role": "assistant",
+    "content": "Hello. Welcome to our online electronics store. I'm Aria, your shopping assistant today. How can I help you find what you're looking for? Are you interested in cameras, headphones, laptops, or something else?",
+    "referenced_products": [],
+    "latency_ms": 528,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-04T16:32:59.124Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 11,
+  "fields": {
+    "session": "3ad877ae-cbcd-4c09-ac14-40082674b128",
+    "role": "user",
+    "content": "how are you",
+    "referenced_products": [],
+    "latency_ms": null,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-04T16:33:05.861Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 12,
+  "fields": {
+    "session": "3ad877ae-cbcd-4c09-ac14-40082674b128",
+    "role": "assistant",
+    "content": "I'm doing great, thanks for asking. I'm here to help you with any questions or needs you might have regarding our products. We have some exciting items available, like the Anker 65W GaN Charger or the AirPods Pro 3. Is there something specific you're looking for or would you like some recommendations?",
+    "referenced_products": [],
+    "latency_ms": 775,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-04T16:33:06.649Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 13,
+  "fields": {
+    "session": "3ad877ae-cbcd-4c09-ac14-40082674b128",
+    "role": "user",
+    "content": "tmr kache ki ki produt ace",
+    "referenced_products": [],
+    "latency_ms": null,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-04T16:33:25.110Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 14,
+  "fields": {
+    "session": "3ad877ae-cbcd-4c09-ac14-40082674b128",
+    "role": "assistant",
+    "content": "It seems like there might be a bit of a language barrier. I'm here to help with any questions about our available products. We have a range of items, including cameras like the Sony Alpha A7 IV, headphones such as the Sony WH-1000XM6, and laptops like the MacBook Pro 14 M4. Could you please clarify or provide more details about what you're looking for?",
+    "referenced_products": [],
+    "latency_ms": 518,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-04T16:33:25.645Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 15,
+  "fields": {
+    "session": "3ad877ae-cbcd-4c09-ac14-40082674b128",
+    "role": "user",
+    "content": "how many product you have",
+    "referenced_products": [],
+    "latency_ms": null,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-04T16:33:55.519Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 16,
+  "fields": {
+    "session": "3ad877ae-cbcd-4c09-ac14-40082674b128",
+    "role": "assistant",
+    "content": "We currently have 2 products available: \n* Anker 65W GaN Charger\n* AirPods Pro 3\nBoth are in stock, with the Anker charger having 65 units available and the AirPods Pro 3 having 45 units available.",
+    "referenced_products": [
+      "anker-anker-65w-gan-charger",
+      "apple-airpods-pro-3"
+    ],
+    "latency_ms": 475,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-04T16:33:56.009Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 17,
+  "fields": {
+    "session": "986d63f9-a18a-45a0-bfd7-07c762cccf78",
+    "role": "user",
+    "content": "hi",
+    "referenced_products": [],
+    "latency_ms": null,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-05T13:48:18.178Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 18,
+  "fields": {
+    "session": "986d63f9-a18a-45a0-bfd7-07c762cccf78",
+    "role": "assistant",
+    "content": "নমস্কার! আমি আপনার অনলাইন ইলেকট্রনিক্স, জুতা এবং পোশাকের দোকানে সাহায্য করার জন্য এখানে। আপনি কি খুঁজছেন? আমি আপনাকে পণ্য খুঁজে পেতে, বিকল্পগুলি তুলনা করতে এবং প্রশ্নগুলির উত্তর দিতে সাহায্য করতে পারি।",
+    "referenced_products": [],
+    "latency_ms": 1057,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-05T13:48:19.248Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 19,
+  "fields": {
+    "session": "986d63f9-a18a-45a0-bfd7-07c762cccf78",
+    "role": "user",
+    "content": "hi",
+    "referenced_products": [],
+    "latency_ms": null,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-05T13:59:48.749Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 20,
+  "fields": {
+    "session": "986d63f9-a18a-45a0-bfd7-07c762cccf78",
+    "role": "assistant",
+    "content": "আসসালামু আলাইকুম! আমি আপনার অনলাইন ইলেকট্রনিক্স, জুতা এবং পোশাকের দোকানে সাহায্য করার জন্য এখানে। আপনি কি খুঁজছেন? আমি আপনাকে পণ্য খুঁজে পেতে, বিকল্পগুলি তুলনা করতে এবং প্রশ্নগুলির উত্তর দিতে সাহায্য করতে পারি। আপনার কি কোনো নির্দিষ্ট পণ্য বা বিভাগ সম্পর্কে জানতে চান?",
+    "referenced_products": [],
+    "latency_ms": 1028,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-05T13:59:49.792Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 21,
+  "fields": {
+    "session": "986d63f9-a18a-45a0-bfd7-07c762cccf78",
+    "role": "user",
+    "content": "shirt ache?",
+    "referenced_products": [],
+    "latency_ms": null,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-05T14:18:02.952Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 22,
+  "fields": {
+    "session": "986d63f9-a18a-45a0-bfd7-07c762cccf78",
+    "role": "assistant",
+    "content": "আপনি শার্ট খুঁজছেন? আমাদের দোকানে বিভিন্ন ধরনের শার্ট রয়েছে, কিন্তু আমাদের তথ্যে শার্টের সঠিক তথ্য নেই। আমি আপনাকে ক্যামেরা, হেডফোন, ল্যাপটপ, স্মার্টওয়াচ বা অন্যান্য পণ্য সম্পর্কে তথ্য দিতে পারি। আপনি কি এই পণ্যগুলির মধ্যে কোনোটি সম্পর্কে জানতে চান?",
+    "referenced_products": [],
+    "latency_ms": 1332,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-05T14:18:04.297Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 23,
+  "fields": {
+    "session": "986d63f9-a18a-45a0-bfd7-07c762cccf78",
+    "role": "user",
+    "content": "kokhon delivery dite parben",
+    "referenced_products": [],
+    "latency_ms": null,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-05T14:18:51.615Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 24,
+  "fields": {
+    "session": "986d63f9-a18a-45a0-bfd7-07c762cccf78",
+    "role": "assistant",
+    "content": "আমাদের দোকানে অর্ডার করার পরে ডেলিভারির সময় নির্ভর করে আপনার অবস্থান এবং অর্ডারের পণ্যের উপর। আমরা সাধারণত অর্ডার করার ৩-৭ কার্যদিবসের মধ্যে ডেলিভারি দিতে পারি। তবে, আমি সরাসরি অর্ডার করতে বা ডেলিভারির সময় নির্ধারণ করতে পারি না। আপনি যদি অর্ডার করতে চান, তাহলে আপনাকে আমাদের ওয়েবসাইটে যেতে হবে এবং চেকআউট প্রক্রিয়া সম্পূর্ণ করতে হবে। আমি আপনাকে পণ্য খুঁজে পেতে এবং তুলনা করতে সাহায্য করতে পারি।",
+    "referenced_products": [],
+    "latency_ms": 1678,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-05T14:18:53.307Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 25,
+  "fields": {
+    "session": "986d63f9-a18a-45a0-bfd7-07c762cccf78",
+    "role": "user",
+    "content": "tumi ki banglish bujo",
+    "referenced_products": [],
+    "latency_ms": null,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-05T14:20:54.003Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 26,
+  "fields": {
+    "session": "986d63f9-a18a-45a0-bfd7-07c762cccf78",
+    "role": "assistant",
+    "content": "হ্যাঁ, আমি বাংলা এবং ইংরেজি উভয় ভাষায় যোগাযোগ করতে পারি, কিন্তু আমাকে বাংলা ভাষায় যোগাযোগ করতে বলা হয়েছে। তাই, আমি বাংলা ভাষায় উত্তর দিচ্ছি। আপনি যদি ইংরেজিতে যোগাযোগ করতে চান, তাহলে আমি আপনাকে বলব যে আমাকে বাংলা ভাষায় যোগাযোগ করতে বলা হয়েছে।",
+    "referenced_products": [],
+    "latency_ms": 1166,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-05T14:20:55.181Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 27,
+  "fields": {
+    "session": "986d63f9-a18a-45a0-bfd7-07c762cccf78",
+    "role": "user",
+    "content": "ki ki product ase",
+    "referenced_products": [],
+    "latency_ms": null,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-05T14:30:52.814Z"
+  }
+},
+{
+  "model": "chat.chatmessage",
+  "pk": 28,
+  "fields": {
+    "session": "986d63f9-a18a-45a0-bfd7-07c762cccf78",
+    "role": "assistant",
+    "content": "আমাদের দোকানে বিভিন্ন ধরনের পণ্য রয়েছে, যেমন:\n* ক্যামেরা: Sony Alpha A7 IV\n* হেডফোন: Sony WH-1000XM6, Bose QuietComfort Ultra\n* ল্যাপটপ: MacBook Pro 14 M4, Lenovo Legion Pro 7\n* স্মার্টওয়াচ: Garmin Fenix 8\n* অ্যাকসেসরিজ: Logitech G Pro X Superlight 2, Logitech MX Master 3S\nআপনি কি এই পণ্যগুলির মধ্যে কোনোটি সম্পর্কে জানতে চান?",
+    "referenced_products": [
+      "sony-sony-alpha-a7-iv",
+      "sony-sony-wh-1000xm6",
+      "apple-macbook-pro-14-m4",
+      "garmin-garmin-fenix-8",
+      "logitech-logitech-g-pro-x-superlight-2",
+      "logitech-logitech-mx-master-3s"
+    ],
+    "latency_ms": 1003,
+    "was_error": false,
+    "error_detail": "",
+    "created_at": "2026-08-05T14:30:53.829Z"
+  }
+}
+]

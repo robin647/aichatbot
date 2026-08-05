@@ -1,0 +1,30 @@
+{% load humanize %}
+<div class="product-card">
+    {% if product.discount_percent %}<span class="pc-badge">-{{ product.discount_percent }}%</span>{% endif %}
+    <div class="pc-image">
+        <img src="{{ product.image_url }}" alt="{{ product.name }}" loading="lazy">
+    </div>
+    <div class="pc-body">
+        <div class="pc-category">{{ product.category.name|default:product.category }}</div>
+        <div class="pc-name">{{ product.name }}</div>
+        <div class="pc-rating">
+            <i class="bi bi-star-fill"></i> {{ product.rating }}
+            <span class="pc-reviews">({{ product.review_count|default:0 }})</span>
+        </div>
+        <p class="pc-desc">{{ product.description|truncatewords:14 }}</p>
+        <div class="pc-price-row">
+            <div>
+                {% if product.discount_price %}
+                    <span class="pc-price-old">${{ product.price }}</span>
+                    <span class="pc-price">${{ product.discount_price }}</span>
+                {% else %}
+                    <span class="pc-price">${{ product.price }}</span>
+                {% endif %}
+            </div>
+            <span class="pc-stock {% if not product.in_stock %}pc-stock-out{% endif %}">
+                {{ product.stock_label }}
+            </span>
+        </div>
+        <a href="{{ product.get_absolute_url }}" class="pc-btn">View details</a>
+    </div>
+</div>
